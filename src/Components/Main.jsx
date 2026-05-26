@@ -1,6 +1,15 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 
 function Main() {
+
+  const navigate =useNavigate();
+
+  const handleClick= () => {
+    navigate ("/list")
+  }
+
+
   return (
     <div className="min-h-screen w-full bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 flex items-center justify-center p-6">
       
@@ -81,6 +90,8 @@ function Main() {
           {/* Button */}
           <div className="md:col-span-2 mt-4">
             <button
+
+            onClick={handleClick}
               type="submit"
               className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-xl shadow-lg hover:shadow-blue-300 transition-all duration-300"
             >

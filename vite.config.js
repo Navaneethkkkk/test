@@ -12,9 +12,13 @@ export default defineConfig({
       registerType: 'autoUpdate',
 
       manifest: {
-        name: 'My PWA App',
+        name: 'My PWA',
         short_name: 'PWA',
-        description: 'My React PWA App',
+
+        start_url: '/',
+        display: 'standalone',
+
+        background_color: '#ffffff',
         theme_color: '#000000',
 
         icons: [
